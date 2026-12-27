@@ -1,0 +1,39 @@
+{
+  "version": "0.3.2",
+  "description": "Pure-Rust system monitor, 10-step triage playbook, network analyzer, hardware benchmarks, and zero-dependency MCP server.",
+  "homepage": "https://github.com/hcilabsdev/ostatmenus",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/hcilabsdev/ostatmenus/releases/download/v0.3.2/OpenStatMenus-v0.3.2-windows-x64.exe#/ostatmenus.exe",
+      "hash": "3e76ebe17f02a2d4268260fbf557a19d166e51132579d3d281280cea9a8a2ce4"
+    },
+    "arm64": {
+      "url": "https://github.com/hcilabsdev/ostatmenus/releases/download/v0.3.2/OpenStatMenus-v0.3.2-windows-arm64.exe#/ostatmenus.exe",
+      "hash": "f3118c4cdb5a9c2892d9e214b3690ce2200e26793330e26ffa4ca340aef1a12b"
+    }
+  },
+  "bin": "ostatmenus.exe",
+  "shortcuts": [
+    [
+      "ostatmenus.exe",
+      "OpenStatMenus"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/hcilabsdev/ostatmenus"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/hcilabsdev/ostatmenus/releases/download/v$version/OpenStatMenus-v$version-windows-x64.exe#/ostatmenus.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/hcilabsdev/ostatmenus/releases/download/v$version/OpenStatMenus-v$version-windows-arm64.exe#/ostatmenus.exe"
+      }
+    },
+    "hash": {
+      "url": "https://github.com/hcilabsdev/ostatmenus/releases/download/v$version/SHA256SUMS.txt"
+    }
+  }
+}
